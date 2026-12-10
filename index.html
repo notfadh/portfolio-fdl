@@ -191,59 +191,34 @@
 
     <!-- ============ CONTACT ============ -->
     
-<form
-  class="panel contact-form"
-  id="contactForm"
-  action="https://formsubmit.co/emailkamu@gmail.com"
-  method="POST"
->
-  <!-- Pengaturan email -->
-  <input type="hidden" name="_subject" value="Pesan Baru dari Website Portfolio">
-  <input type="hidden" name="_template" value="table">
+<section id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">03 / Contact</span>
+          <h2>Hubungi saya</h2>
+          <p class="section-head__sub">Punya ide atau mau ngobrol? Kirim pesan di bawah ini.</p>
+        </div>
 
-  <!-- Nama -->
-  <div class="mb-3">
-    <label for="name" class="form-label">Nama</label>
-    <input
-      type="text"
-      class="form-control"
-      id="name"
-      name="name"
-      placeholder="Nama kamu"
-      required
-    />
-  </div>
-
-  <!-- Email -->
-  <div class="mb-3">
-    <label for="email" class="form-label">Email</label>
-    <input
-      type="email"
-      class="form-control"
-      id="email"
-      name="email"
-      placeholder="nama@email.com"
-      required
-    />
-  </div>
-
-  <!-- Pesan -->
-  <div class="mb-4">
-    <label for="pesan" class="form-label">Pesan</label>
-    <textarea
-      class="form-control"
-      id="pesan"
-      name="message"
-      rows="4"
-      placeholder="Tulis pesan..."
-      required
-    ></textarea>
-  </div>
-
-  <button type="submit" class="btn btn-ink w-100">
-    Kirim <i class="bi bi-send"></i>
-  </button>
-</form>
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-lg-6 reveal">
+            <form class="panel contact-form" id="contactForm">
+              <div class="mb-3">
+                <label for="name" class="form-label">Nama</label>
+                <input type="text" class="form-control" id="name" placeholder="Nama kamu" required />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" placeholder="nama@email.com" required />
+              </div>
+              <div class="mb-4">
+                <label for="pesan" class="form-label">Pesan</label>
+                <textarea class="form-control" id="pesan" rows="4" placeholder="Tulis pesan..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-ink w-100">Kirim <i class="bi bi-send"></i></button>
+              <p class="form-note" id="formNote" role="status"></p>
+            </form>
+          </div>
+        </div>
 
 
         <!-- kontak sosial -->

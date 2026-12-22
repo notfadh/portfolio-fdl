@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fadhil Ibrahim | Portfolio</title>
+    <meta name="description" content="Portfolio Fadhil Ibrahim, siswa RPL dan junior programmer." />
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="bootstrap-5/css/bootstrap.css" />
+    <link rel="stylesheet" href="bootstrap-icons/bootstrap-icons.css" />
+    <!-- css saya -->
+    <link rel="stylesheet" href="css-portfolio.css" />
+    <noscript><style>.loader{display:none}.reveal,[data-hero]{opacity:1!important;transform:none!important}body.is-loading{overflow:auto}</style></noscript>
+  </head>
+
+  <body id="home" class="is-loading">
+    <!-- ============ LOADER ============ -->
+    <div class="loader" id="loader" aria-hidden="true">
+      <div class="loader__panel loader__panel--top"></div>
+      <div class="loader__panel loader__panel--bottom"></div>
+      <div class="loader__content">
+        <div class="loader__logo">fdl<span>.</span>ib</div>
+        <div class="loader__bar"><span id="loaderBar"></span></div>
+        <div class="loader__count"><span id="loaderCount">0</span>%</div>
+      </div>
+    </div>
+
+    <!-- ============ NAVBAR ============ -->
+    <nav class="navbar navbar-expand-lg sticky-top site-nav" id="nav">
+      <div class="container">
+        <a class="navbar-brand" href="#home">fdl<span>.</span>ib</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list fs-2"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#project">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ============ HERO ============ -->
+    <header class="hero">
+      <div class="hero__blob hero__blob--1"></div>
+      <div class="hero__blob hero__blob--2"></div>
+
+      <div class="container position-relative">
+        <div class="row align-items-center justify-content-center g-5">
+          <div class="col-lg-6 order-2 order-lg-1 text-center text-lg-start">
+            <p class="hero__hi" data-hero="1">Halo, saya</p>
+            <h1 class="hero__name" data-hero="2">Fadhil<br />Ibrahim<span class="dot">.</span></h1>
+            <p class="hero__role" data-hero="3">
+              <span id="typed"></span><span class="caret"></span>
+            </p>
+            <div class="hero__cta" data-hero="4">
+              <a href="#project" class="btn btn-ink">Lihat Project <i class="bi bi-arrow-down-short"></i></a>
+              <a href="#contact" class="btn btn-ghost">Hubungi Saya</a>
+            </div>
+          </div>
+
+          <div class="col-lg-5 order-1 order-lg-2 text-center" data-hero="2">
+            <div class="avatar">
+              <div class="avatar__ring"></div>
+              <img src="img/fadhil-ib.jpeg" alt="Foto Fadhil Ibrahim" class="avatar__img" />
+              <span class="avatar__chip avatar__chip--a"><i class="bi bi-code-slash"></i> RPL</span>
+              <span class="avatar__chip avatar__chip--b"><i class="bi bi-stars"></i> 16 th</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll ke bawah"><i class="bi bi-chevron-down"></i></a>
+    </header>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">01 / About</span>
+          <h2>Tentang saya</h2>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <div class="col-lg-6 reveal">
+            <div class="panel h-100">
+              <p class="about__text">
+                Halo, namaku <strong>Fadhil Ibrahim</strong>. Saya dari jurusan Rekayasa Perangkat Lunak (RPL), usia 16 tahun. Selama dua tahun di SMK, saya mempelajari dasar programming.
+                <br>
+                Selain itu, saya memiliki sifat ramah, mudah bergaul,
+                dan senang mempelajari dan mencoba hal-hal baru, khususnya di
+                bidang teknologi.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-5 reveal" style="--d: 0.1s">
+            <div class="panel h-100">
+              <h3 class="panel__title">Hal yang sudah kupelajari</h3>
+              <ul class="skills">
+                <li><i class="bi bi-filetype-html"></i> HTML dan CSS Bootstrap</li>
+                <li><i class="bi bi-filetype-php"></i> PHP Dasar</li>
+                <li><i class="bi bi-database"></i> Dasar Database MySQL (DML,DDL)</li>
+                <li><i class="bi bi-list-nested"></i> Navbar CSS native</li>
+                <li><i class="bi bi-vector-pen"></i> Figma: desain UI website dan prototipe</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="project" class="section-tint">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">02 / Projects</span>
+          <h2>Project saya</h2>
+          <p class="section-head__sub">Beberapa hal yang pernah saya buat.</p>
+        </div>
+        <div class="row g-4" id="projectGrid">
+          <!--CARD PROJECT 1-->
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="project-card">
+              <div class="project-card__media">
+                <img src="img/figma-projek.png" alt="Tampilan Project 1" loading="lazy" />
+                <span class="project-card__num">01</span>
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Design UI Website Music</h3>
+                <p class="project-card__desc">Saya membuat design web musik yang tampilan minimalis. Saya menggunakan penerapan prototipe, auto-layout, tools figma dasar. </p>
+                <ul class="project-card__tags">
+                  <li>FIGMA</li>
+                  <li>UI Design Web</li>
+                </ul>
+                <a href="https://www.figma.com/proto/mNyPKCuMxiFP5TgNlKW94A/belajar-figma-fdl?node-id=254-28&p=f&t=YsoGuEaxL3XMNtDn-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=254%3A28" target="_blank" rel="noopener" class="project-card__link">Lihat Project <i class="bi bi-arrow-up-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!--CARD PROJECT 2-->
+          <div class="col-md-6 col-lg-4 reveal" style="--d: 0.1s">
+            <article class="project-card">
+              <div class="project-card__media">
+                <img src="img/wimcycle-projek.png" alt="Tampilan Project 2" loading="lazy" />
+                <span class="project-card__num">02</span>
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">WIMCYCLE - Website Redesign</h3>
+                <p class="project-card__desc">Saya membuat desain ulang halaman depan website wimcyle yang sudah ada. Dengan menggunakan HTML,CSS,JavaScript,Bootstrap</p>
+                <ul class="project-card__tags">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>BOOTSTRAP</li>
+                </ul>
+                <a href="https://notfadh.github.io/wimcycle/" target="_blank" rel="noopener" class="project-card__link">Lihat Project <i class="bi bi-arrow-up-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!--CARD PROJECT 3-->
+          <div class="col-md-6 col-lg-4 reveal" style="--d: 0.2s">
+            <article class="project-card">
+              <div class="project-card__media">
+                <img src="img/navbar-native.png" alt="Tampilan Project 3" loading="lazy" />
+                <span class="project-card__num">03</span>
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Navbar Native</h3>
+                <p class="project-card__desc">Mendesain navbar mengunakan css dasar, menggunakan dasar tag CSS seperti justify-content,Align-items,Gap,Margin,Padding
+                </p>
+                <ul class="project-card__tags">
+                  <li>CSS</li>
+                  <li>HTML</li>
+                </ul>
+                <a href="https://notfadh.github.io/navbar-css-native/" target="_blank" rel="noopener" class="project-card__link">Lihat Project <i class="bi bi-arrow-up-right"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">03 / Contact</span>
+          <h2>Hubungi saya</h2>
+          <p class="section-head__sub">Punya ide atau mau ngobrol? Kirim pesan di bawah ini.</p>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-lg-6 reveal">
+            <form class="panel contact-form" id="contactForm">
+              <div class="mb-3">
+                <label for="name" class="form-label">Nama</label>
+                <input type="text" class="form-control" id="name" placeholder="Nama kamu" required />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" placeholder="nama@email.com" required />
+              </div>
+              <div class="mb-4">
+                <label for="pesan" class="form-label">Pesan</label>
+                <textarea class="form-control" id="pesan" rows="4" placeholder="Tulis pesan..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-ink w-100">Kirim <i class="bi bi-send"></i></button>
+              <p class="form-note" id="formNote" role="status"></p>
+            </form>
+          </div>
+        </div>
+
+        <!-- kontak sosial -->
+        <div class="row justify-content-center mt-5">
+          <div class="col-lg-8">
+            <p class="social-title reveal">Atau temui saya di</p>
+            <div class="row g-3 reveal" style="--d: 0.1s">
+              <div class="col-md-4">
+                <a href="https://www.instagram.com/fdl_ibr0_0/" target="_blank" rel="noopener" class="social-card social-card--ig">
+                  <span class="social-card__icon"><i class="bi bi-instagram"></i></span>
+                  <span class="social-card__text"><small>Instagram</small><strong>@fdl_ibr0_0</strong></span>
+                </a>
+              </div>
+              <div class="col-md-4">
+                <a href="https://www.tiktok.com/@fdl_ib" target="_blank" rel="noopener" class="social-card social-card--tt">
+                  <span class="social-card__icon"><i class="bi bi-tiktok"></i></span>
+                  <span class="social-card__text"><small>TikTok</small><strong>@fdl_ib</strong></span>
+                </a>
+              </div>
+              <div class="col-md-4">
+                <a href="#" class="social-card social-card--tel">
+                  <span class="social-card__icon"><i class="bi bi-telephone-fill"></i></span>
+                  <span class="social-card__text"><small>Telepon</small><strong>081282067799</strong></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="site-footer">
+      <div class="container">
+        <a href="#home" class="footer-brand">fdl<span>.</span>ib</a>
+
+        <ul class="footer-nav">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#project">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <p class="footer-built">
+          Website ini dibuat dengan <strong>Bootstrap</strong>, <strong>JavaScript</strong>, <strong>CSS</strong>
+          dan bantuan AI <strong>Claude</strong>.
+        </p>
+
+        <p class="footer-copy mb-0">
+          &copy; 2026 <a href="https://www.instagram.com/fdl_ibr0_0/" target="_blank" rel="noopener">Fadhil Ibrahim</a>
+          &middot; Dibuat dengan <i class="bi bi-heart-fill"></i>
+        </p>
+      </div>
+    </footer>
+
+    <a href="#home" class="to-top" id="toTop" aria-label="Kembali ke atas"><i class="bi bi-arrow-up"></i></a>
+
+    <script src="bootstrap-5/js/bootstrap.bundle.js"></script>
+    <script src="js/portfolio.js"></script>
+  </body>
+</html>
